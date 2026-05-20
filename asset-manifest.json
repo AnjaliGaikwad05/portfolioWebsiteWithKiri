@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/portfolioWebsiteWithKiri/static/css/main.14018adb.css",
+    "main.js": "/portfolioWebsiteWithKiri/static/js/main.579259f7.js",
+    "static/js/453.fbfbfbba.chunk.js": "/portfolioWebsiteWithKiri/static/js/453.fbfbfbba.chunk.js",
+    "index.html": "/portfolioWebsiteWithKiri/index.html",
+    "main.14018adb.css.map": "/portfolioWebsiteWithKiri/static/css/main.14018adb.css.map",
+    "main.579259f7.js.map": "/portfolioWebsiteWithKiri/static/js/main.579259f7.js.map",
+    "453.fbfbfbba.chunk.js.map": "/portfolioWebsiteWithKiri/static/js/453.fbfbfbba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14018adb.css",
+    "static/js/main.579259f7.js"
+  ]
+}
